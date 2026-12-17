@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+  <!-- Обов'язковий метатег Viewport для мобільних пристроїв -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головна</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- 1. Адаптивна шапка -->
+  <header class="site-header">
+    <div class="logo">PhoneticLab</div>
+    <nav class="nav-menu">
+      <a href="index.html" id="active">Головна</a>
+      <a href="plan.html">Оновити план</a>
+      <a href="forma.html">Зареєструватися</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. Промо-блок (Hero Section) -->
+    <section id="hero" class="hero">
+        <h1>Тренажер вимови та слуху</h1>
+        <p>Розбирайте фонетичні символи, слухайте контрастні звуки й закріплюйте матеріал у практичних картках — усе в одному місці для занять у зручному темпі.</p>
+    </section>
+
+    <!-- 3. Блок з медіаконтентом (Video + Audio) -->
+    <section id="media" class="media-section">
+      <h2>Відео- та аудіоматеріали</h2>
+      
+      <div class="media-grid">
+        <!-- Відеоплеєр -->
+        <div class="media-card">
+          <h3>Відео-лекція: Основи фонетики та IPA</h3>
+          <p>16-хвилинне пояснення всіх 44 звуків англійської мови (голосних та приголосних) і правил читання фонетичної транскрипції.</p>
+          <div class="video-container">
+            <video controls poster="images/Pre.jpg" preload="metadata">
+              <source src="media/Vid.mp4" type="video/mp4">
+              Ваш браузер не підтримує тег video.
+            </video>
+          </div>
+        </div>
+
+        <!-- Аудіоплеєр -->
+        <div class="media-card">
+          <h3>Аудіо-вправа на сприйняття звуків</h3>
+          <p>Інтерактивний аудіо-тест із 40 мінімальними парами слів (наприклад, seat vs sit, bed vs bad), де ви слухаєте диктора та обираєте правильний варіант.</p>
+          <div class="audio-container">
+            <audio controls preload="auto">
+              <source src="media/Aud.mp3" type="audio/mpeg">
+              Ваш браузер не підтримує тег audio.
+            </audio>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Адаптивна сітка карток (Features / Gallery) -->
+    <section id="features" class="gallery-section">
+      <h2>Текстові картки із завданням</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Завдання 1: </h3>
+          <p>Прочитайте фонетичну транскрипцію нижче та запишіть відповідні англійські слова орфографічно. <br>
+            /ˈnɒlɪdʒ/ <br>
+            /θɔːt/ <br>
+            /ˈbɪznəs/ <br>
+            /ˌedʒuˈkeɪʃn/ <br>
+            /ˈfɪzɪks/ <br>
+            Відповіді для перевірки: 1. knowledge, 2. thought, 3. business, 4. education, 5. physics.</p>
+        </article>
+
+        <article class="card">
+          <h3>Завдання 2: </h3>
+          <p>У кожному рядку три слова мають однаковий голосний звук під наголосом, а одне — інший. Знайдіть слово, яке відрізняється за звучанням. <br>
+            beat — seat — great — heat <br>
+            cut — put — but — shut <br>
+            home — phone — gone — stone <br>
+            food — mood — good — rude <br>
+            Відповіді для перевірки: 1. great (/eɪ/, решта — /iː/), 2. put (/ʊ/, решта — /ʌ/), 3. gone (/ɒ/, решта — /əʊ/), 4. good (/ʊ/, решта — /uː/).</p>
+        </article>
+
+        <article class="card">
+          <h3>Завдання 3: Мінімальні пари в контексті</h3>
+          <p>Оберіть правильне слово зі схожим звучанням залежно від змісту речення та зверніть увагу на різницю між коротким та довгим звуками. <br>
+            Please take a [sit / seat] by the window. (/ɪ/ vs /iː/) <br>
+            Don't [slip / sleep] on the wet floor! (/ɪ/ vs /iː/) <br>
+            Look at that huge [ship / sheep] in the harbour. (/ɪ/ vs /iː/) <br>
+            He lost his [cap / cup] during the windy walk. (/æ/ vs /ʌ/) <br>
+            The dog is hiding [under / wander] the table. (/ʌ/ vs /ɒ/) <br>
+            Відповіді для перевірки: 1. seat, 2. slip, 3. ship, 4. cap, 5. under.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Підвал сайту -->
+  <footer id="about" class="site-footer">
+    <p>&copy; 2026 Лабораторна робота №11 студента Петращука Івана 512 групи</p>
+  </footer>
+</body>
+</html>

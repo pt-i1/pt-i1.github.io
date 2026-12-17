@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+         <meta charset="UTF-8">
+           <meta name="viewport" content="width=device-width, initial-scale=1.0">
+           <title>Форма</title>
+           <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="logo">PhoneticLab</div>
+            <nav class="nav-menu">
+                <a href="index.html">Головна</a>
+                <a href="plan.html">Оновити план</a>
+                <a href="forma.html" id="active">Зареєструватися</a>
+            </nav>
+        </header>
+        <main class="container">
+            <h1>Форма реєстрації</h1>
+            <form action="#" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>Особисті дані</legend>
+
+                    <div class="form-group">
+                        <label for="fullname">ПІБ:</label>
+                        <br>
+                        <input type="text" id="fullname" name="fullname"
+                            placeholder="Прізвище Ім'я По батькові" required>
+                        <br>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Електронна пошта:</label><br>
+                        <input type="email" id="email" name="email"
+                            pattern="[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}"
+                            placeholder="example@mail.com"
+                            required>
+                            <br>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Номер телефону:</label><br>
+                        <input type="tel" id="phone" name="phone"
+                            pattern="\([0-9]{3}\)\s[0-9]{3}-[0-9]{2}-[0-9]{2}"
+                            placeholder="(050) 111-22-33" 
+                            title="Формат: (050) 111-22-33" required>
+                        <br>
+                    </div>
+                </fieldset>
+                
+                <div class="form-actions">
+                    <button type="reset">Очистити дані</button>
+                    <button type="submit">Відправити дані</button>
+                </div>
+            </form>
+        </main>
+        <footer id="about" class="site-footer">
+            <p>&copy; 2026 Лабораторна робота №11 студента Петращука Івана 512 групи</p>
+        </footer>
+    </body>
+</html>

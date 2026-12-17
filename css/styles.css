@@ -1,0 +1,251 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #242582;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#active {
+  color: #f64c72;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  z-index: 50;
+  background-color: #242582;
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 2px solid #f64c72;
+}
+
+main {
+  margin-top: 70px;
+  flex: 1 0 auto;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f64c72;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap; /* Дозволяє переноситись рядам, якщо екран дуже вузький */
+  justify-content: center;
+  gap: 15px;
+}
+
+.nav-menu a {
+  color: #99738e;
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap; /* Заборонeно переносити текст всередині одного пункту */
+}
+
+.nav-menu a:hover {
+  color: #f64c72;
+}
+
+.hero {
+  padding: 40px 20px;
+  text-align: center;
+  background: #2f2fa2;
+}
+
+.hero h1 {
+  font-size: clamp(1.6rem, 5vw, 2.5rem); /* Адаптивний розмір шрифту */
+  margin-bottom: 15px;
+  color: #f43f5e;
+}
+
+.hero p {
+  color: #94a3b8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Блок медіа-експонатів */
+.media-section, .gallery-section {
+  padding: 30px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.media-section h2, .gallery-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #f43f5e;
+}
+
+.media-grid {
+  display: flex;
+  flex-direction: column; /* На мобільних відео та аудіо йдуть один під одним */
+  gap: 25px;
+}
+
+.media-card {
+  background-color: #553d67;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #99738e;
+  margin: 10px;
+}
+
+.media-card h3 {
+  margin-bottom: 15px;
+}
+
+/* Адаптивний контейнер для відео з фіксованим співвідношенням сторін 16:9 */
+video {
+  width: 100%;
+  aspect-ratio: 16 / 9;/* Пропорції контейнера 16:9 (стандарт для відео) */
+  object-fit: cover; /* Заповнення контейнера без деформації та розтягування */
+  border-radius: 8px;
+}
+
+.video-container video {
+  margin-top: 15px;
+}
+
+/* Адаптивний аудіоплеєр */
+.audio-container audio {
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* Адаптивна сітка карток (CSS Grid) */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* На мобільному — 1 колонка */
+  gap: 20px;
+}
+
+.card {
+  background-color: #553d67;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #99738e;
+  margin: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h2 {
+  padding: 15px 15px 5px 15px;
+  text-align: center;
+  color: #f1f5f9;
+}
+
+.card hr {
+  color: #f1f5f9;
+}
+
+.card h3 {
+  padding: 15px 15px 5px 15px;
+  color: #f1f5f9;
+}
+
+.card p {
+  padding: 0 15px 15px 15px;
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+/* налаштування форми */
+.container {
+  padding: 30px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #2f2fa2;
+  color: #99738e;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+fieldset {
+  border: 1px solid #4077ff;
+  border-radius: 15px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+legend {font-weight: bold;
+  font-style: italic;
+  padding: 0 10px;
+  color: #95b7ff;
+}
+.form-group {margin-bottom: 15px;}
+.form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+button {
+  color: white;
+  padding: 5px;
+  border-radius: 10px;
+}
+button[type="submit"] {
+  background-color: #2f2fa2;
+}
+button[type="submit"]:hover {
+  background-color: #6c6ca3;
+}
+button[type="reset"] {
+  background-color: #f43f5e;
+}
+button[type="reset"]:hover {
+  background-color: rgb(250, 146, 146);
+}
+
+@media (min-width: 768px) {
+  
+  /* Перебудова шапки в один горизонтальний рядок */
+  .site-header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .nav-menu {
+    gap: 25px;
+  }
+
+  /* Розміщення відео та аудіо у 2 колонки поруч */
+  .media-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Розміщення карток галереї у 3 колонки */
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
